@@ -51,3 +51,6 @@ Icon
 # Unit test temporary video recordings
 unit_test/screen_capture_*.mp4
 *.mp4
+
+# Presentation guide (kept locally only)
+docs/presentation_guide.md
